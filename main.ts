@@ -1,4 +1,5 @@
 // Revision after render check: thumbnail legibility confirmed, kept.
+// Second revision: byte guard re-checked against the 1 MiB gate.
 // Entry: retro-futuristic mission patch, one square image.
 // Brief: high-contrast patch for an autonomous night-shift AI
 // operator, judged on clarity, composition, legibility, style.
